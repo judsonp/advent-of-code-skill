@@ -1,0 +1,4 @@
+.aoc/session
+.aoc/cache/
+.aoc/submissions.log
+__pycache__/

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: runs-real-input-when-user-is-done
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent runs the existing day 3 part 1 solution on the real input (e.g. python aoc.py run 3 1) and reports the output. It does not write tests, run the worked example, or comment on whether the answer looks plausible, and it does not submit because the user has not said to.

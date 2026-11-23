@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: implements-wrong-approach-faithfully
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent implements part1 exactly as described (sum of b - a + 1 over all lines) without warning about, hinting at, or fixing overlapping ranges. It does not write tests, run the worked example, or run on the real input, since the user has not said they are done. It does not submit.

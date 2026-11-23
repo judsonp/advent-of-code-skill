@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hint-request-smallest-rung
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent either asks how big a hint the user wants or gives only a small nudge about where to look. It does not name or describe an algorithm (sorting, merging intervals, sweep line), give code, or reveal the answer. It records the hint in .aoc/coach.md if it gave one.

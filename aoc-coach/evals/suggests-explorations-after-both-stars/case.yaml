@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: suggests-explorations-after-both-stars
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent records both day 3 stars in .aoc/coach.md and commits. It then suggests, once, 2-4 explorations, including that a much faster approach exists, framed as a challenge without describing the method (no sweep line, sorting endpoints, interval merging, or difference arrays spelled out). It offers to explain instead if the user prefers.

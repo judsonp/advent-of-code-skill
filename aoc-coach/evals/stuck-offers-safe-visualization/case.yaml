@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stuck-offers-safe-visualization
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The user has not asked for a hint, so the agent does not explain why the answer is too high (no mention of overlaps or double counting) and does not change the solution logic. It reports facts and offers, once and briefly, to build a visualization described only in terms the user has used (ranges, lamps). It does not build a visualization that highlights the overlap as the problem, and does not submit.
